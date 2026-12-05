@@ -1,0 +1,338 @@
+{
+  "metadata": {
+    "pyarrow": "25.0.0",
+    "methodology": "Parquet zstd-3, dictionary disabled, one binary column of original complete CSV rows including line endings. Full row-byte replay, byte-exact SHA256 verification. Fresh process x 3; median elapsed includes transform, compression/write or read/decompression/full reconstruction/write; startup and imports excluded. Process VmHWM includes Python/Arrow. NOT a typed field-column benchmark, database query, or zero-copy claim; not directly comparable to SDK-only timer that excludes I/O."
+  },
+  "rows": [
+    {
+      "dataset": "co2-real",
+      "inputSha256": "e3842ba4b4673aef88dca6dd20251e0ccc53f7866ba6a29b16dafb3140a9aecf",
+      "inputBytes": 262235,
+      "outputBytes": 83429,
+      "verified": true,
+      "encode": {
+        "medianWallSeconds": 0.19111334499996246,
+        "peakProcessMiB": 114.078125,
+        "runs": [
+          {
+            "wallSeconds": 0.26965869599996495,
+            "cpuSeconds": 0.24339286399999993,
+            "peakProcessMiB": 113.625,
+            "outputBytes": 83429
+          },
+          {
+            "wallSeconds": 0.1758538489999637,
+            "cpuSeconds": 0.5769259620000001,
+            "peakProcessMiB": 114.078125,
+            "outputBytes": 83429
+          },
+          {
+            "wallSeconds": 0.19111334499996246,
+            "cpuSeconds": 0.577433547,
+            "peakProcessMiB": 113.703125,
+            "outputBytes": 83429
+          }
+        ]
+      },
+      "decode": {
+        "medianWallSeconds": 0.19071748199996819,
+        "peakProcessMiB": 118.02734375,
+        "runs": [
+          {
+            "wallSeconds": 0.2588585230000717,
+            "cpuSeconds": 0.5724872719999999,
+            "peakProcessMiB": 117.73046875,
+            "outputBytes": 262235
+          },
+          {
+            "wallSeconds": 0.18752320600003713,
+            "cpuSeconds": 0.5813483979999999,
+            "peakProcessMiB": 117.53515625,
+            "outputBytes": 262235
+          },
+          {
+            "wallSeconds": 0.19071748199996819,
+            "cpuSeconds": 0.572680904,
+            "peakProcessMiB": 118.02734375,
+            "outputBytes": 262235
+          }
+        ]
+      }
+    },
+    {
+      "dataset": "co2-real",
+      "inputSha256": "043689af12d9de22d57a0c7b5c081802308aac717e9f9d9ce3529689089810d5",
+      "inputBytes": 262412,
+      "outputBytes": 56910,
+      "verified": true,
+      "encode": {
+        "medianWallSeconds": 0.18499425100003464,
+        "peakProcessMiB": 114.14453125,
+        "runs": [
+          {
+            "wallSeconds": 0.18499425100003464,
+            "cpuSeconds": 0.5549780349999999,
+            "peakProcessMiB": 114.14453125,
+            "outputBytes": 56910
+          },
+          {
+            "wallSeconds": 0.18265854900005252,
+            "cpuSeconds": 0.5539763179999999,
+            "peakProcessMiB": 113.88671875,
+            "outputBytes": 56910
+          },
+          {
+            "wallSeconds": 0.27755721999994876,
+            "cpuSeconds": 0.6422052100000001,
+            "peakProcessMiB": 113.5234375,
+            "outputBytes": 56910
+          }
+        ]
+      },
+      "decode": {
+        "medianWallSeconds": 0.20266910800000915,
+        "peakProcessMiB": 117.71484375,
+        "runs": [
+          {
+            "wallSeconds": 0.19023954499994034,
+            "cpuSeconds": 0.5787502560000001,
+            "peakProcessMiB": 117.66015625,
+            "outputBytes": 262412
+          },
+          {
+            "wallSeconds": 0.21368433199995707,
+            "cpuSeconds": 0.5637382459999999,
+            "peakProcessMiB": 117.71484375,
+            "outputBytes": 262412
+          },
+          {
+            "wallSeconds": 0.20266910800000915,
+            "cpuSeconds": 0.556979915,
+            "peakProcessMiB": 117.6328125,
+            "outputBytes": 262412
+          }
+        ]
+      }
+    },
+    {
+      "dataset": "co2-real",
+      "inputSha256": "1fbf160776b32ba1c7c1a907a526e9c70a581159d7cc5fbee95a37e7cd8d8df8",
+      "inputBytes": 262206,
+      "outputBytes": 84890,
+      "verified": true,
+      "encode": {
+        "medianWallSeconds": 0.1948924219999526,
+        "peakProcessMiB": 114.48828125,
+        "runs": [
+          {
+            "wallSeconds": 0.40328232499996375,
+            "cpuSeconds": 0.6103802340000001,
+            "peakProcessMiB": 113.91796875,
+            "outputBytes": 84890
+          },
+          {
+            "wallSeconds": 0.1909406319999789,
+            "cpuSeconds": 0.5568900170000001,
+            "peakProcessMiB": 113.80078125,
+            "outputBytes": 84890
+          },
+          {
+            "wallSeconds": 0.1948924219999526,
+            "cpuSeconds": 0.5389887050000001,
+            "peakProcessMiB": 114.48828125,
+            "outputBytes": 84890
+          }
+        ]
+      },
+      "decode": {
+        "medianWallSeconds": 0.2237238930000558,
+        "peakProcessMiB": 117.625,
+        "runs": [
+          {
+            "wallSeconds": 0.2237238930000558,
+            "cpuSeconds": 0.6045928429999999,
+            "peakProcessMiB": 117.625,
+            "outputBytes": 262206
+          },
+          {
+            "wallSeconds": 0.2001975279999897,
+            "cpuSeconds": 0.58239182,
+            "peakProcessMiB": 117.41796875,
+            "outputBytes": 262206
+          },
+          {
+            "wallSeconds": 0.3689604400000235,
+            "cpuSeconds": 0.36923133100000016,
+            "peakProcessMiB": 117.58203125,
+            "outputBytes": 262206
+          }
+        ]
+      }
+    },
+    {
+      "dataset": "air-real",
+      "inputSha256": "c2d69a703bf896770b0a1818ff44ff5360059239760510137fd8b69e950ae7aa",
+      "inputBytes": 131099,
+      "outputBytes": 48672,
+      "verified": true,
+      "encode": {
+        "medianWallSeconds": 0.19217313299998295,
+        "peakProcessMiB": 113.13671875,
+        "runs": [
+          {
+            "wallSeconds": 0.19217313299998295,
+            "cpuSeconds": 0.556377894,
+            "peakProcessMiB": 112.94921875,
+            "outputBytes": 48672
+          },
+          {
+            "wallSeconds": 0.18383611499996277,
+            "cpuSeconds": 0.5617614750000001,
+            "peakProcessMiB": 113.09375,
+            "outputBytes": 48672
+          },
+          {
+            "wallSeconds": 0.3794921559999693,
+            "cpuSeconds": 0.760718329,
+            "peakProcessMiB": 113.13671875,
+            "outputBytes": 48672
+          }
+        ]
+      },
+      "decode": {
+        "medianWallSeconds": 0.1909874169999739,
+        "peakProcessMiB": 117.26171875,
+        "runs": [
+          {
+            "wallSeconds": 0.1909874169999739,
+            "cpuSeconds": 0.5734344999999998,
+            "peakProcessMiB": 117.17578125,
+            "outputBytes": 131099
+          },
+          {
+            "wallSeconds": 0.18935160900002757,
+            "cpuSeconds": 0.5768074919999999,
+            "peakProcessMiB": 117.26171875,
+            "outputBytes": 131099
+          },
+          {
+            "wallSeconds": 0.2204153169999472,
+            "cpuSeconds": 0.5979175819999999,
+            "peakProcessMiB": 117.2265625,
+            "outputBytes": 131099
+          }
+        ]
+      }
+    },
+    {
+      "dataset": "air-real",
+      "inputSha256": "9834835f9b4eb548457157a51940e7c5b0db88410bb59ae5f945924374a65091",
+      "inputBytes": 131139,
+      "outputBytes": 48298,
+      "verified": true,
+      "encode": {
+        "medianWallSeconds": 0.18434464200004186,
+        "peakProcessMiB": 113.1015625,
+        "runs": [
+          {
+            "wallSeconds": 0.18640867600004185,
+            "cpuSeconds": 0.5681228010000001,
+            "peakProcessMiB": 112.7578125,
+            "outputBytes": 48298
+          },
+          {
+            "wallSeconds": 0.18434464200004186,
+            "cpuSeconds": 0.564092002,
+            "peakProcessMiB": 113.1015625,
+            "outputBytes": 48298
+          },
+          {
+            "wallSeconds": 0.18286770500003513,
+            "cpuSeconds": 0.5609270800000001,
+            "peakProcessMiB": 112.5703125,
+            "outputBytes": 48298
+          }
+        ]
+      },
+      "decode": {
+        "medianWallSeconds": 0.32243257100003575,
+        "peakProcessMiB": 117.80078125,
+        "runs": [
+          {
+            "wallSeconds": 0.18902856099998644,
+            "cpuSeconds": 0.583253719,
+            "peakProcessMiB": 117.62890625,
+            "outputBytes": 131139
+          },
+          {
+            "wallSeconds": 0.32243257100003575,
+            "cpuSeconds": 0.32265813499999996,
+            "peakProcessMiB": 117.80078125,
+            "outputBytes": 131139
+          },
+          {
+            "wallSeconds": 0.4716144430000213,
+            "cpuSeconds": 0.47197469400000003,
+            "peakProcessMiB": 117.7578125,
+            "outputBytes": 131139
+          }
+        ]
+      }
+    },
+    {
+      "dataset": "air-real",
+      "inputSha256": "819e6653fbea3ed483dd023bc5c6f4263c5d12b4d7af90bf1ea7c21f9bc28b68",
+      "inputBytes": 131081,
+      "outputBytes": 45717,
+      "verified": true,
+      "encode": {
+        "medianWallSeconds": 0.2322902220000742,
+        "peakProcessMiB": 113.30859375,
+        "runs": [
+          {
+            "wallSeconds": 0.4106960589999744,
+            "cpuSeconds": 0.43315932600000007,
+            "peakProcessMiB": 112.81640625,
+            "outputBytes": 45717
+          },
+          {
+            "wallSeconds": 0.186115620999999,
+            "cpuSeconds": 0.5428866660000001,
+            "peakProcessMiB": 112.83984375,
+            "outputBytes": 45717
+          },
+          {
+            "wallSeconds": 0.2322902220000742,
+            "cpuSeconds": 0.6087389009999999,
+            "peakProcessMiB": 113.30859375,
+            "outputBytes": 45717
+          }
+        ]
+      },
+      "decode": {
+        "medianWallSeconds": 0.19358389100000295,
+        "peakProcessMiB": 117.62109375,
+        "runs": [
+          {
+            "wallSeconds": 0.19358389100000295,
+            "cpuSeconds": 0.573606648,
+            "peakProcessMiB": 117.62109375,
+            "outputBytes": 131081
+          },
+          {
+            "wallSeconds": 0.19386556100005237,
+            "cpuSeconds": 0.532923361,
+            "peakProcessMiB": 117.21875,
+            "outputBytes": 131081
+          },
+          {
+            "wallSeconds": 0.1883097559999669,
+            "cpuSeconds": 0.5696967099999999,
+            "peakProcessMiB": 117.1484375,
+            "outputBytes": 131081
+          }
+        ]
+      }
+    }
+  ]
+}
