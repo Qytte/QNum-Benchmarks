@@ -1,8 +1,8 @@
-# QNum — public benchmark release v3
+# QNum - public benchmark release v3
 
 **Numeric compression, measured on real records and reproducible industry layouts.**
 
-QNum is Qytte's licensed numeric-data product. It can be used with QSwift or Qompress and optionally with Qstream Smart Builder. This folder contains public evidence and open inspection/sample/baseline tools — **not the proprietary SDK, trainer or profiles**.
+QNum is Qytte's licensed numeric-data product. It can be used with QSwift or Qompress and optionally with Qstream Smart Builder. This folder contains public evidence and open inspection/sample/baseline tools - **not the proprietary SDK, trainer or profiles**.
 
 ## Start with the results
 
@@ -16,7 +16,7 @@ QNum is Qytte's licensed numeric-data product. It can be used with QSwift or Qom
 
 Read **BENCHMARK-RESULTS.md** for headline tables and every native comparison, including controls and net losses. Use **summary.csv** for sortable dataset/codec/mode totals. The raw JSON files preserve all repetitions and provenance.
 
-## Real-data highlights — QNum at level 3
+## Real-data highlights - QNum at level 3
 
 | Real dataset | Complete-file reduction | Encode MB/s | Restore MB/s | Encode peak MiB |
 |---|---:|---:|---:|---:|
