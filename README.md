@@ -71,7 +71,7 @@ On Linux, file integrity can also be checked with `sha256sum -c SHA256SUMS.txt`.
 python3 generate-samples.py ./samples
 ```
 
-This creates 16 training and 24 held-out test files plus a SHA-256 manifest. Fixed seeds and target sizes are documented in the generator. These JSONL samples simulate numeric industry layouts; they are not customer records. Rerunning QNum requires a separately licensed private SDK — it is intentionally not bundled here.
+This creates 16 training and 24 held-out test files plus a SHA-256 manifest. Fixed seeds and target sizes are documented in the generator. These JSONL samples simulate numeric industry layouts; they are not customer records. Rerunning QNum requires a separately licensed private SDK - it is intentionally not bundled here.
 
 The open Parquet baseline requires `python3 -m pip install pyarrow`. Run `python3 parquet-baseline.py PATH_TO_REAL_SLICES` against a directory containing co2-real/test-*.bin and air-real/test-*.bin. Results are written beside that script. It measures one binary column of original row bytes, not typed field queries or zero-copy numeric columns. Source slices are not redistributed; request the private reproducible evaluation workflow or recreate the original contiguous slices from recorded source URLs, byte sizes and hashes.
 
